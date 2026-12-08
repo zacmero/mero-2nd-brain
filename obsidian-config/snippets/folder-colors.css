@@ -456,14 +456,8 @@
 }
 
 /* 10. Hide System & JSON Files from File Tree */
-.nav-file-title[data-path$=".json"],
-.nav-file-title[data-path*="sync-conflict"],
-.tree-item-self[data-path$=".json"],
-.tree-item-self[data-path*="sync-conflict"],
-.nav-file:has([data-path$=".json"]),
-.nav-file:has([data-path*="sync-conflict"]),
-.tree-item:has([data-path$=".json"]),
-.tree-item:has([data-path*="sync-conflict"]) {
+.nav-file:has(> [data-path$=".json"]),
+.nav-file:has(> [data-path*="sync-conflict"]) {
   display: none !important;
 }
 
